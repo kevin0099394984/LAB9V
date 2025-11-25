@@ -1,0 +1,79 @@
+/* Fondo general de la página: con degradado fresa-pa' la elegancia */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; /* Fuente más moderna */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e2e2e2, #ffffff); /* Degradado elegante */
+    min-height: 100vh; /* Para que cubra toda la pantalla */
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Centrado vertical */
+}
+
+/* Cajita donde va todo: estilacho con sombra y borde suave */
+.container {
+    width: 420px; /* Tamaño ideal pa que no se vea apretado */
+    background: white;
+    padding: 25px;
+    border-radius: 12px; /* Bordes bien suaves */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15); /* Sombra más elegante */
+}
+
+/* Títulos bien vistosos */
+h2 {
+    margin-bottom: 20px;
+    color: #004085; /* Azul serio tipo UTP */
+}
+
+/* Inputs modernos bien chill */
+input {
+    padding: 10px;
+    width: 90%;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Efecto cuando el usuario escribe dentro */
+input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+/* Botón pro, elegante, con animación */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: transform 0.2s, background-color 0.3s ease;
+    width: 95%;
+}
+
+/* Efecto del botón cuando pasas el mouse */
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.03); /* Se hace grandecito bacano */
+}
+
+/* Donde salen los resultados: bien marcadito */
+.resultado {
+    margin-top: 18px;
+    font-weight: bold;
+    font-size: 17px;
+    color: #333;
+}
+
+/* Estilo de botones tipo menú (index.html) */
+a button {
+    width: 95%;
+    margin-bottom: 10px;
+}
